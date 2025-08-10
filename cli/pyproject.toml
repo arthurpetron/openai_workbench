@@ -1,0 +1,11 @@
+
+[project]
+name = "wb-cli"
+version = "0.1.0"
+description = "Workbench CLI"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["typer>=0.12", "requests>=2.32"]
+
+[project.scripts]
+wb = "wb_cli.main:app"

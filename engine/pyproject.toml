@@ -1,0 +1,19 @@
+
+[project]
+name = "wb-engine"
+version = "0.1.0"
+description = "Workbench engine: persistent Docker workspaces and APIs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn>=0.30",
+  "pydantic>=2.8",
+  "docker>=7.0",
+  "sqlite-utils>=3.36",
+  "python-multipart>=0.0.9",
+  "requests>=2.32"
+]
+
+[project.scripts]
+wb-engine = "engine.main:main"
